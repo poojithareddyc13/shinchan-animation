@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>caurasual</title>
+        <style>
+
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            html{
+                font-size: 62.5%;
+            }
+
+            body{
+                height: auto;
+                display: grid;
+                justify-content: center;
+                align-items: center;
+                background-color: black;
+            }
+
+            .images{
+                width:350px;
+                height:350px ;
+                background-color:black;
+                box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+                border-radius: 10px;
+                background-image: url(shinchan1.png);
+                background-size: cover;
+                animation: gallery 20s linear infinite;
+
+            }
+
+            @keyframes gallery {
+                0% { 
+                    background-image: url(shinchan1.png);
+                }
+
+                20%{
+                    background-image: url(shinchan2.png);
+                }
+
+                40%{
+                    background-image: url(shinchan3.webp);
+                }
+
+                60%{
+                    background-image: url(shinchan4.webp);
+                }
+
+                80%{
+                    background-image: url(shinchan\ 5.jpg);
+                }
+
+                100%{
+                    background-image: url(shinchan6.jpeg);
+                }
+            }
+
+            
+        </style>
+
+    </head>
+    <body>
+        <div class="images"></div>
+    </body>
+</html>
